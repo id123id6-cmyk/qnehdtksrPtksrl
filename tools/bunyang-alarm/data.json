@@ -1,15 +1,38 @@
 {
-  "updatedAt": "2026-12-01T12:48:20.830Z",
+  "updatedAt": "2026-12-02T18:58:11.803Z",
   "source": "ApplyhomeInfoDetailSvc/v1/getAPTLttotPblancDetail",
   "range": {
     "gte": "2026-01-01",
-    "lte": "2026-12-01",
+    "lte": "2026-12-02",
     "dateFormat": "YYYY-MM-DD",
     "lookbackMonths": 6,
     "yearStart": "2026-01-01"
   },
-  "count": 329,
+  "count": 330,
   "items": [
+    {
+      "HOUSE_NM": "의왕역 한신더휴(조합원 취소분)",
+      "HOUSE_DTL_SECD_NM": "민영",
+      "HOUSE_SECD_NM": "APT",
+      "SUBSCRPT_AREA_CODE_NM": "경기",
+      "HSSPLY_ADRES": "경기도 의왕시 삼동 244-1번지 일원",
+      "HSSPLY_ZIP": "16091",
+      "TOT_SUPLY_HSHLDCO": 16,
+      "RCRIT_PBLANC_DE": "2026-12-02",
+      "RCEPT_BGNDE": "2026-12-14",
+      "RCEPT_ENDDE": "2026-12-17",
+      "PRZWNER_PRESNATN_DE": "2026-12-23",
+      "MVN_PREARNGE_YM": "202906",
+      "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
+      "BSNS_MBY_NM": "우성4차아파트 및 주변가로주택정비사업조합",
+      "CNSTRCT_ENTRPS_NM": "한신공영(주)",
+      "MDHS_TELNO": "15660879",
+      "HMPG_ADRES": "https://의왕역한신더휴.kr",
+      "NSPRC_NM": "경기일보 ",
+      "CNTRCT_CNCLS_BGNDE": "2027-01-04",
+      "CNTRCT_CNCLS_ENDDE": "2027-01-06",
+      "RENT_SECD_NM": "분양주택"
+    },
     {
       "HOUSE_NM": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
       "HOUSE_DTL_SECD_NM": "민영",
