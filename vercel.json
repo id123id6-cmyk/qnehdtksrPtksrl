@@ -33,6 +33,11 @@
   ],
   "redirects": [
     {
+      "source": "/blog/post-61.html",
+      "destination": "/blog/post-62.html",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
