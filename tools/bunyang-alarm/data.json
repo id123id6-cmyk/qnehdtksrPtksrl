@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T08:54:24.877Z",
+  "updatedAt": "2026-12-09T08:22:23.826Z",
   "source": "ApplyhomeInfoDetailSvc/v1/getAPTLttotPblancDetail",
   "range": {
     "gte": "2026-01-01",
-    "lte": "2026-12-08",
+    "lte": "2026-12-09",
     "dateFormat": "YYYY-MM-DD",
     "lookbackMonths": 6,
     "yearStart": "2026-01-01"
