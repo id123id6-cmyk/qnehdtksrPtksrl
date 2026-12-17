@@ -1,15 +1,38 @@
 {
-  "updatedAt": "2026-12-16T10:29:22.598Z",
+  "updatedAt": "2026-12-17T03:47:26.551Z",
   "source": "ApplyhomeInfoDetailSvc/v1/getAPTLttotPblancDetail",
   "range": {
     "gte": "2026-01-01",
-    "lte": "2026-12-16",
+    "lte": "2026-12-17",
     "dateFormat": "YYYY-MM-DD",
     "lookbackMonths": 6,
     "yearStart": "2026-01-01"
   },
-  "count": 343,
+  "count": 344,
   "items": [
+    {
+      "HOUSE_NM": "영등 해모로 에클라임",
+      "HOUSE_DTL_SECD_NM": "민영",
+      "HOUSE_SECD_NM": "APT",
+      "SUBSCRPT_AREA_CODE_NM": "전북",
+      "HSSPLY_ADRES": "전북특별자치도 익산시 영등동 530-1번지",
+      "HSSPLY_ZIP": "54624",
+      "TOT_SUPLY_HSHLDCO": 393,
+      "RCRIT_PBLANC_DE": "2026-12-16",
+      "RCEPT_BGNDE": "2026-12-21",
+      "RCEPT_ENDDE": "2026-12-23",
+      "PRZWNER_PRESNATN_DE": "2026-12-30",
+      "MVN_PREARNGE_YM": "203003",
+      "PBLANC_URL": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
+      "BSNS_MBY_NM": "영등주공1단지아파트재건축정비사업조합",
+      "CNSTRCT_ENTRPS_NM": "(주)에이치제이중공업 건설부문",
+      "MDHS_TELNO": "0638316066",
+      "HMPG_ADRES": "https://영등해모로.com",
+      "NSPRC_NM": "전북일보 ",
+      "CNTRCT_CNCLS_BGNDE": "2027-01-11",
+      "CNTRCT_CNCLS_ENDDE": "2027-01-13",
+      "RENT_SECD_NM": "분양주택"
+    },
     {
       "HOUSE_NM": "시흥거모지구 A-10블록 공공분양주택(본청약)",
       "HOUSE_DTL_SECD_NM": "국민",
